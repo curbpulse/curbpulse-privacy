@@ -1,0 +1,137 @@
+Enter file contents here<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — CurbPulse</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 3rem 1.25rem 5rem;
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1a1a1a; background: #fff;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .35rem; letter-spacing: -.02em; }
+  .updated { color: #666; font-size: .9rem; margin: 0 0 2.5rem; }
+  h2 { font-size: 1.15rem; margin: 2.5rem 0 .6rem; letter-spacing: -.01em; }
+  p, li { margin: .6rem 0; }
+  ul { padding-left: 1.3rem; }
+  a { color: #0b5fff; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+  th, td { text-align: left; padding: .55rem .6rem; border-bottom: 1px solid #e4e4e4; vertical-align: top; }
+  th { font-weight: 600; }
+  .note { background: #f6f6f6; border-left: 3px solid #0b5fff; padding: .9rem 1rem; margin: 1.5rem 0; font-size: .95rem; }
+  footer { margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid #e4e4e4; color: #666; font-size: .9rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #101010; }
+    .updated, footer { color: #9a9a9a; }
+    th, td { border-bottom-color: #2a2a2a; }
+    .note { background: #1b1b1b; }
+    a { color: #6ea8ff; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy</h1>
+<p class="updated">CurbPulse &middot; Last updated December 8, 2026</p>
+
+<p>CurbPulse is a mobile app that shows distressed and for-sale property records near you and lets you unlock the owner contact information for a property. This policy explains what we collect, why, and what you can do about it. It covers the CurbPulse iOS and Android apps and the CurbPulse API that serves them.</p>
+
+<h2>Information we collect</h2>
+
+<table>
+  <thead>
+    <tr><th>What</th><th>Why</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Account data</strong> — your email address and a hashed password, plus an internal user ID</td>
+      <td>To create and secure your account and to tie your unlocks and quota to you</td>
+    </tr>
+    <tr>
+      <td><strong>Precise location</strong> — device GPS coordinates and heading, read while the app is open and during a drive session</td>
+      <td>To show properties near you and along your route, and to sort them by distance</td>
+    </tr>
+    <tr>
+      <td><strong>Unlock activity</strong> — which property you unlocked, when, and how many unlocks you have used in the current billing period</td>
+      <td>To meter monthly allowances, prevent duplicate charges, and show your history</td>
+    </tr>
+    <tr>
+      <td><strong>Purchase data</strong> — subscription or credit status and transaction identifiers passed to us by the app store</td>
+      <td>To grant the access you paid for and to handle billing problems</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>We do not collect your contacts, photos, microphone audio, or health data. We do not use advertising identifiers and we do not sell personal information.</p>
+
+<h2>Location</h2>
+
+<p>CurbPulse asks for location permission the first time you open the map. Location is used only while the app is in the foreground, including while a drive session is active. If you deny location permission you can still browse, but the app cannot center the map on you or sort properties by distance, and the drive-session feature will not work.</p>
+
+<p>Coordinates are sent to our API to fetch properties in the visible area. We do not store a continuous location history tied to your account.</p>
+
+<h2>Property owner contact information</h2>
+
+<div class="note">
+  When you unlock a property, we show you information about a <strong>third party</strong> — the property owner — which is not your data and is not about you. It comes from public property and tax records.
+</div>
+
+<p>An unlock returns the owner's name, mailing address, phone numbers, and email addresses where the records contain them. We deliver this to you for the purpose of contacting the owner about that property, such as a purchase, sale, or rental inquiry. You agree not to use it for harassment, to build your own contact database, to resell it, or for any purpose prohibited by law, including telemarketing rules such as the U.S. National Do Not Call Registry.</p>
+
+<p>If you are a property owner and want your contact information removed from what we return, email us at the address below with the property address and we will suppress it.</p>
+
+<h2>Who we share data with</h2>
+
+<ul>
+  <li><strong>Supabase</strong> — authentication and database hosting for accounts, unlocks, and quotas.</li>
+  <li><strong>Railway</strong> — hosting for the CurbPulse API servers that handle your requests.</li>
+  <li><strong>RevenueCat and the app stores</strong> — subscription and purchase validation (Apple App Store, Google Play).</li>
+  <li><strong>Property data providers</strong> — we send the map viewport to these services to look up property records. We do not send your identity or account details with those lookups.</li>
+</ul>
+
+<p>We also disclose information if the law requires it, or to protect our rights and the safety of others. If CurbPulse is acquired, account data may transfer as part of that transaction; this policy would continue to apply until updated.</p>
+
+<h2>How long we keep it</h2>
+
+<p>Account, unlock, and quota records are kept while your account exists. Delete your account and we delete or anonymize those records within 30 days, except records we must keep for tax, accounting, or fraud-prevention purposes. Server logs are kept for a short period for troubleshooting and then discarded.</p>
+
+<h2>Your choices and rights</h2>
+
+<ul>
+  <li><strong>Location:</strong> turn it off at any time in your device settings.</li>
+  <li><strong>Access and correction:</strong> ask us for a copy of your account data or ask us to correct it.</li>
+  <li><strong>Deletion:</strong> email us from your account address and we will delete your account and its data.</li>
+  <li><strong>Marketing:</strong> we do not send marketing email. If that changes, every message will have an unsubscribe link.</li>
+</ul>
+
+<p>Depending on where you live (for example California, the EEA, or the UK), you may have additional rights to access, port, restrict, or object to processing. We honor these requests regardless of where you live. We never charge for a privacy request.</p>
+
+<h2>Children</h2>
+
+<p>CurbPulse is a business tool intended for adults. It is not directed to anyone under 18, and we do not knowingly collect data from children. If we learn we have, we delete it.</p>
+
+<h2>Security</h2>
+
+<p>Data travels over encrypted connections (HTTPS), passwords are stored hashed by our authentication provider, and access to production systems is limited. No system is perfectly secure, so use a unique password for your CurbPulse account.</p>
+
+<h2>Changes to this policy</h2>
+
+<p>If we change how we handle data, we update this page and revise the date at the top. Material changes will also be announced in the app.</p>
+
+<h2>Contact</h2>
+
+<p>Questions, data requests, or owner opt-out requests: <a href="mailto:brt.lovings@gmail.com">brt.lovings@gmail.com</a></p>
+
+<footer>
+  CurbPulse &middot; <a href="mailto:brt.lovings@gmail.com">brt.lovings@gmail.com</a>
+</footer>
+
+</main>
+</body>
+</html>
